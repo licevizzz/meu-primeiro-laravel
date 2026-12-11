@@ -1,13 +1,14 @@
-{{-- @dd($name, $hobbes) --}}
-
-<h1>Hello, World!</h1>
-<p> Oii, meu nome é {{ $name }}</p>
-<p>Meu hobbes são:</p>
-
-<ul> 
-  @foreach ($hobbes as $hobbe)
-    <li>
-      {{ $hobbe }}
-    </li>
-  @endforeach
-</ul>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ asset('css/home.css') }}">
+    <title>
+      {{ config('app.name') }}
+    </title>
+</head>
+<body>
+    <h1 class="tittle">Olá, {{ $name }}!</h1>
+</body>
+</html>
+ 
